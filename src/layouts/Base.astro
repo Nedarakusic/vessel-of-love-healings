@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{title}</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-nav">
+    <nav class="nav-inner container--wide">
+      <a href="/" class="nav-logo">Vessel of Love Healings</a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/about">About</a></li>
+        <li><a href="/offerings">Offerings</a></li>
+        <li><a href="/distance-healing">Distance Healing</a></li>
+        <li><a href="/connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE CONTENT -->
+  <main>
+    <slot />
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer section section--sacred-umber">
+    <div class="footer-inner container--wide">
+      <div class="footer-col">
+        <p class="footer-brand">Vessel of Love Healings</p>
+        <p>Makarska, Croatia · Australia · Worldwide</p>
+      </div>
+      <div class="footer-col">
+        <p>
+          <a href="mailto:vesseloflovehealings@gmail.com">vesseloflovehealings@gmail.com</a>
+        </p>
+        <p>
+          <a href="https://wa.me/61421514060">WhatsApp: +61 421 514 060</a>
+        </p>
+      </div>
+      <div class="footer-col footer-note">
+        <p><em>Sessions offered in person and by distance. In-person sessions available at local rates in Croatia. Distance sessions available internationally. Reach out to discuss what's right for you.</em></p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Vessel of Love Healings</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle') as HTMLButtonElement;
+    const links  = document.getElementById('nav-links') as HTMLUListElement;
+    toggle?.addEventListener('click', () => {
+      const open = links.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+
+</body>
+</html>
