@@ -1,0 +1,64 @@
+---
+export interface Props {
+  title: string;
+  tag?: string;
+  body: string;
+  location: string;
+  href: string;
+  signature?: boolean;
+}
+const { title, tag, body, location, href, signature = false } = Astro.props;
+---
+
+<div class:list={['offering-card', { 'offering-card--signature': signature }]}>
+  {tag && <p class="card-tag">{tag}</p>}
+  <h3 class="card-title">{title}</h3>
+  <p class="card-body">{body}</p>
+  <p class="card-location"><em>{location}</em></p>
+  <a href={href} class="btn-secondary">Learn more →</a>
+</div>
+
+<style>
+  .offering-card {
+    background: var(--sacred-white);
+    border: 1px solid var(--warm-sand);
+    border-radius: 14px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .offering-card--signature {
+    border-top: 4px solid var(--temple-teal);
+  }
+
+  .card-tag {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--temple-teal);
+  }
+
+  .card-title {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--sacred-umber);
+    line-height: 1.3;
+  }
+
+  .card-body {
+    font-size: 0.95rem;
+    color: var(--sacred-umber);
+    opacity: 0.85;
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  .card-location {
+    font-size: 0.85rem;
+    color: var(--temple-rust);
+    margin-bottom: 0;
+  }
+</style>
