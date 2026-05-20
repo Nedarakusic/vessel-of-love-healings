@@ -17,7 +17,7 @@ import Base from '../layouts/Base.astro';
           style="border-radius: 12px; width: 100%; object-fit: cover; max-height: 560px;"
         />
       </div>
-      <div style="display: flex; flex-direction: column; justify-content: center; gap: 1.2rem;">
+      <div class="hero-text-col">
         <h1>Distance healing — how it works, and why it does.</h1>
         <p>Energy is not limited by location. This is not a belief — it is the lived experience of every client who has received a session from across the world and felt the shift in real time. Neda has sent healing from the Adriatic shore, from the forest, from wherever she felt the elements were being called into the work.</p>
         <p>The session finds you.</p>
@@ -60,4 +60,13 @@ import Base from '../layouts/Base.astro';
     </div>
   </section>
 
+
+<style>
+  .hero-text-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+  }
+</style>
 </Base>

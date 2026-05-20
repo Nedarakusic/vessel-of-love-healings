@@ -1,0 +1,14 @@
+[
+  {
+    "id": "task-tasks-5-9",
+    "key": "tasks-5-9",
+    "content": "Task completed: tasks-5-9",
+    "namespace": "tasks",
+    "type": "task-outcome",
+    "metadata": {
+      "success": true,
+      "quality": 0.85
+    },
+    "createdAt": 1779272604290
+  }
+]
