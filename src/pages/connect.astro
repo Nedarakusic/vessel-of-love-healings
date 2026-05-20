@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Connect — Vessel of Love Healings"
+  description="Reach out by email or WhatsApp. Neda will respond personally. Sessions in person in Croatia and Australia, and by distance worldwide."
+>
+
+  <!-- HERO / INTRO -->
+  <section class="section section--sacred-white">
+    <div class="container--wide two-col">
+      <div>
+        <img
+          src="/images/07_connect-primary.jpg"
+          alt="Neda on the Croatian coast at sunset, Adriatic sea behind her, smiling warmly"
+          style="border-radius: 12px; width: 100%; object-fit: cover; max-height: 520px;"
+        />
+      </div>
+      <div style="display: flex; flex-direction: column; justify-content: center; gap: 1.2rem;">
+        <h1>Ready to feel what shifts?</h1>
+        <p>Sessions are available in person in Makarska, Croatia and in Australia, and by distance to clients worldwide. Reach out by email or WhatsApp — Neda will respond personally to discuss what you're looking for and which session is right for you.</p>
+        <p>There is no checkout cart here. This begins with a conversation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING NOTE -->
+  <section class="section section--canyon text-center">
+    <div class="container--narrow">
+      <p>Sessions are offered at local rates for in-person clients in Croatia, and at international rates for distance clients and Australian sessions. Pricing is shared when you reach out. If you have questions about what is available and what it costs, simply ask.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT DETAILS -->
+  <section class="section section--sacred-white text-center">
+    <div class="container--narrow">
+      <p class="contact-item">
+        <a href="mailto:vesseloflovehealings@gmail.com">vesseloflovehealings@gmail.com</a>
+      </p>
+      <p class="contact-item">
+        <a href="https://wa.me/61421514060">WhatsApp: +61 421 514 060</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM (Netlify Forms) -->
+  <section class="section section--sacred-white">
+    <div class="container--narrow">
+      <form
+        name="contact"
+        method="POST"
+        netlify
+        netlify-honeypot="bot-field"
+        action="/success"
+      >
+        <input type="hidden" name="form-name" value="contact" />
+        <p style="display:none;">
+          <label>Don't fill this out: <input name="bot-field" /></label>
+        </p>
+
+        <div class="form-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">What are you looking for?</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <p class="form-helper">Tell Neda whatever feels right — where you are, what you're carrying, what kind of session interests you. There is no wrong answer.</p>
+        </div>
+
+        <button type="submit" class="btn-primary">Send →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="section section--turquoise-mist">
+    <div class="container--mid">
+      <div class="location-cols">
+        <div>
+          <p><strong>In person:</strong><br/>
+          Makarska, Croatia <em>(primary location, most of the year)</em><br/>
+          Australia <em>(available several months annually)</em><br/>
+          Other locations by arrangement</p>
+        </div>
+        <div>
+          <p><strong>Distance:</strong><br/>
+          Available worldwide<br/>
+          Offered in English<br/>
+          Croatian language available on request</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Base>
+
+<style>
+  .contact-item {
+    font-size: 1.05rem;
+    margin-bottom: 0.75rem;
+  }
+  .contact-item a {
+    color: var(--hathors-stone);
+    font-weight: 500;
+  }
+</style>
