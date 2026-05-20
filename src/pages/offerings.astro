@@ -1,0 +1,123 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Sessions & Offerings — Vessel of Love Healings"
+  description="Bodywork, Reiki, The Vessel Session, and Distance Healing. In person in Croatia and Australia. By distance, worldwide."
+>
+
+  <!-- HERO / INTRO -->
+  <section class="section section--sacred-white text-center">
+    <div class="container--mid">
+      <h1>What I offer — and what each session holds.</h1>
+      <p style="margin-top: 1.5rem;">Each session begins before you arrive. I prepare — attuning, aligning, clearing the space — so that when you walk in, something has already shifted. What happens from there depends on what your body is ready to release. The modality is the container. The healing is the frequency.</p>
+      <p>Sessions are offered in person in Makarska, Croatia, and in Australia. Distance sessions are available to clients worldwide. Reach out to discuss which session is right for you — pricing is shared personally, not on a menu. In-person sessions in Croatia are offered at local rates; distance and international sessions are priced accordingly.</p>
+    </div>
+  </section>
+
+  <!-- THE VESSEL SESSION (SIGNATURE) -->
+  <section class="section section--temple-teal" id="vessel-session">
+    <div class="container--wide two-col">
+      <div>
+        <img
+          src="/images/04_offerings-hands.jpg"
+          alt="Neda standing at an ancient Egyptian temple wall, both hands pressed gently against the carved hieroglyphs"
+          style="border-radius: 12px; width: 100%; object-fit: cover; max-height: 560px;"
+        />
+      </div>
+      <div class="vessel-text">
+        <p class="vessel-tag">✦ Signature Offering</p>
+        <h2>The Vessel Session</h2>
+        <p class="vessel-sub">Where bodywork and Reiki become one.</p>
+        <p>This is the session Neda is most known for.</p>
+        <p>It is not massage with Reiki added on. From the moment of first contact, both are fully present — hands reading the tissue and the energy field simultaneously, following what the body is ready to give. Where something needs to be held, she holds. Where energy needs to be poured in rather than worked out, she works that way. The body dictates. She follows.</p>
+        <p>Crystals may be present. Music and frequency will be. The atmosphere is prepared before you arrive. You may talk, or go quiet, or find somewhere in between — the session holds all of it.</p>
+        <p>You will leave lighter than you arrived. What was stored will have begun to move.</p>
+        <p class="session-details"><em>60 minutes · In person — Makarska, Croatia and Australia</em></p>
+        <a href="/connect" class="btn-primary" style="margin-top: 0.5rem;">Enquire about The Vessel Session →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REMEDIAL MASSAGE -->
+  <section class="section section--canyon text-center" id="remedial-massage">
+    <div class="container">
+      <h2>Remedial Massage</h2>
+      <p class="offering-sub">Therapeutic bodywork that listens.</p>
+      <p>Neda works the body as a whole — not concentrating on one area, but moving through legs, arms, back, shoulders, allowing energy to integrate and flow through the entire system. She reads where the body is holding: tension, tightness, the places where something has been gripped for a long time. She works with it. Never against it.</p>
+      <p>Pressure is guided by you throughout. The atmosphere — music, frequency, sometimes something visual — is set before you enter the room. You bring your own rhythm: conversation if you need to talk, silence if you need to disappear, somewhere in between if that is where you are today.</p>
+      <p>Reiki moves through every session naturally. It is not separate from the work. It is the work.</p>
+      <p class="session-details"><em>60 minutes · In person — Makarska, Croatia and Australia</em></p>
+      <a href="/connect" class="link-inline" style="margin-top: 0.5rem; display: inline-block;">Enquire →</a>
+    </div>
+  </section>
+
+  <!-- REIKI IN PERSON -->
+  <section class="section section--sacred-white text-center" id="reiki-in-person">
+    <div class="container">
+      <h2>Reiki — In Person</h2>
+      <p class="offering-sub">Energy work, hands placed with intention.</p>
+      <p>You will lie on the table. Touch will be gentle — placing of hands rather than movement — or, if what you need is presence without contact, there will be no touch at all. Neda works through the layers of the energetic body: what is held in the field, what is held in the tissue, what needs to be released at a level the hands alone cannot reach.</p>
+      <p>Crystals may be incorporated. Information may come through — impressions, knowing, something that wants to be named. Neda will offer it without requiring you to make meaning of it in the moment. It is enough to receive. The understanding often comes later.</p>
+      <p class="session-details"><em>60 minutes · In person — Makarska, Croatia and Australia</em></p>
+      <a href="/connect" class="link-inline" style="margin-top: 0.5rem; display: inline-block;">Enquire →</a>
+    </div>
+  </section>
+
+  <!-- DISTANCE HEALING PREVIEW -->
+  <section class="section section--adriatic text-center">
+    <div class="container--mid">
+      <h2>Distance Healing</h2>
+      <p class="offering-sub">Energy has no boundary. Neither does this work.</p>
+      <p>You do not need to be in the same room. You do not need to be on the same continent. Distance Reiki reaches you wherever you are — and Neda has sent healing from a beach in Croatia to a client on the other side of the world, from a forest because that is what she felt was needed, from wherever she was called to be for that particular session.</p>
+      <p>The session finds you.</p>
+      <p class="session-details"><em>60 minutes · Available worldwide · Offered in English</em></p>
+      <a href="/distance-healing" class="btn-primary" style="margin-top: 0.5rem; background: var(--temple-teal);">See how distance sessions work →</a>
+    </div>
+  </section>
+
+</Base>
+
+<style>
+  .vessel-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    justify-content: center;
+  }
+  .vessel-text p { margin-bottom: 0; }
+
+  .vessel-tag {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--hathors-stone);
+  }
+
+  .vessel-sub {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--adriatic);
+  }
+
+  .session-details {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+  }
+
+  .section--temple-teal .session-details { color: var(--adriatic); }
+  .section--canyon .session-details { color: var(--temple-rust); }
+  .section--sacred-white .session-details { color: var(--temple-rust); }
+
+  .offering-sub {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--temple-rust);
+    margin-bottom: 1.2rem;
+    margin-top: 0.4rem;
+  }
+</style>
