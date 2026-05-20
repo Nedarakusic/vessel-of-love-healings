@@ -1,8 +1,154 @@
 ---
 import Base from '../layouts/Base.astro';
+import OfferingCard from '../components/OfferingCard.astro';
 ---
-<Base title="Vessel of Love Healings" description="Coming soon">
-  <section style="padding: 80px 1.5rem; text-align: center;">
-    <h1>Coming soon</h1>
+
+<Base
+  title="Vessel of Love Healings — Bodywork, Reiki & Distance Healing"
+  description="Neda offers bodywork, Reiki, and distance healing — in person in Croatia and Australia, and worldwide. Love, moved through hands and intention."
+>
+
+  <!-- SECTION 2: HERO -->
+  <section class="section section--sacred-white hero-section">
+    <div class="container--wide two-col">
+      <div class="hero-image">
+        <img
+          src="/images/01_home-hero.jpg"
+          alt="Neda at Luxor Temple, red scarf flowing in the wind against golden stone columns"
+          width="600"
+          height="800"
+          style="border-radius: 12px; width: 100%; object-fit: cover; max-height: 560px;"
+        />
+      </div>
+      <div class="hero-text">
+        <h1>I was born healing.</h1>
+        <p class="hero-sub">Bodywork, Reiki, and energy healing — in person in Croatia and Australia, and by distance, worldwide.</p>
+        <a href="/offerings" class="btn-primary">Find your session →</a>
+      </div>
+    </div>
   </section>
+
+  <!-- SECTION 3: PHILOSOPHY STRIP -->
+  <section class="section section--canyon text-center">
+    <div class="container">
+      <p class="philosophy-text">Something has been stored in your body for a long time.</p>
+      <p>You may not know exactly what it is. You don't need to. What your body holds, it can also release — when it finally feels safe enough to let go.</p>
+      <p>That is what I offer. Not a technique. A frequency. Love, moved through hands and intention and prayer, into the places where you have been carrying more than you know.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: OFFERINGS PREVIEW -->
+  <section class="section section--sacred-white">
+    <div class="container--wide">
+      <div class="cards-grid">
+        <OfferingCard
+          title="✦ THE VESSEL SESSION"
+          tag="Signature"
+          body="Bodywork and Reiki woven into one — from the first moment of contact. The session Neda is most known for. Your body is met entirely on its own terms."
+          location="In person · Croatia & Australia"
+          href="/offerings#vessel-session"
+          signature={true}
+        />
+        <OfferingCard
+          title="REMEDIAL MASSAGE"
+          body="Therapeutic bodywork that listens to the whole body — not just the obvious places. Reiki flows naturally throughout. Pressure guided by you."
+          location="In person · Croatia & Australia"
+          href="/offerings#remedial-massage"
+        />
+        <OfferingCard
+          title="REIKI — IN PERSON"
+          body="Hands placed with intention. Touch that is gentle, stationary, or — if the body calls for it — not there at all. Energy poured through the layers the hands cannot reach."
+          location="In person · Croatia & Australia"
+          href="/offerings#reiki-in-person"
+        />
+        <OfferingCard
+          title="DISTANCE HEALING"
+          body="Reiki sent across time and space. Available to anyone, anywhere. Neda has sent sessions from the Adriatic shore, from a forest, from wherever the elements were being called into the work."
+          location="Available worldwide"
+          href="/distance-healing"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: TESTIMONIALS -->
+  <section class="section section--turquoise-mist text-center">
+    <div class="container--wide">
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <blockquote>"I left lighter and more centred, with noticeable improvements in my mood and stress levels. Her gentle approach and deep knowledge of Reiki made the experience truly transformative."</blockquote>
+          <cite>— Sarah</cite>
+        </div>
+        <div class="testimonial">
+          <blockquote>"Every time I feel so many shifts within me — I leave lighter, happier, more myself. It feels as if a weight has been released."</blockquote>
+          <cite>— Tiffany</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: ABOUT TEASER -->
+  <section class="section section--temple-teal">
+    <div class="container--wide two-col">
+      <div>
+        <img
+          src="/images/02_about-hero.jpg"
+          alt="Neda at Luxor Temple at sunset, red shawl draped over her head, looking upward in the golden light"
+          style="border-radius: 12px; width: 100%; object-fit: cover; max-height: 520px;"
+        />
+      </div>
+      <div>
+        <h2>Neda has been healing since before she knew the word for it.</h2>
+        <p style="margin-top: 1.2rem; margin-bottom: 1.8rem;">Her mother's pain dissolved when Neda was born. Friends noticed her hands before she had any training. Egypt confirmed what she already was.</p>
+        <a href="/about" class="about-link">Read her story →</a>
+      </div>
+    </div>
+  </section>
+
 </Base>
+
+<style>
+  .hero-section .two-col {
+    min-height: 70vh;
+    padding: 2rem 1.5rem;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    color: var(--temple-rust);
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+
+  .philosophy-text {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+
+  .about-link {
+    color: var(--sacred-white);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(251,244,238,0.4);
+    padding-bottom: 2px;
+    transition: border-color 0.2s;
+  }
+  .about-link:hover {
+    border-color: var(--hathors-stone);
+    color: var(--hathors-stone);
+    text-decoration: none;
+  }
+
+  @media (max-width: 768px) {
+    .hero-section .two-col { min-height: auto; }
+  }
+</style>
